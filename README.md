@@ -4,7 +4,7 @@ A simple set of CUE Workflow commands enabling you to write and execute tests ju
 
 ## Getting started
 
-First, create your tests in a package of your choosing - `ved` was written following @mogsies
+First, create your tests in a package of your choosing - `ved` was written following @mogsie's
 post on [CUElang discussions](https://github.com/cue-lang/cue/discussions/2902), and as such
 expects a `tests` package by default. You may, however, name it any way you like.
 
